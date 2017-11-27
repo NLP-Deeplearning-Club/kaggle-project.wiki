@@ -1,1 +1,9 @@
+# 汇总
+
 + <https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers>
+
+
+# attention 模型
+
++ [END-TO-END ATTENTION-BASED LARGE VOCABULARY SPEECH RECOGNITION](https://arxiv.org/pdf/1508.04395.pdf)
++ [Attention is All You Need](https://arxiv.org/pdf/1706.03762.pdf)[中文知乎翻译](https://zhuanlan.zhihu.com/p/27600655)
