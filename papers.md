@@ -6,6 +6,12 @@
 
 + <https://zhuanlan.zhihu.com/p/28054589>
 
+# 几种语音识别模型
+
++ [Attention based model for 语音识别](https://zhuanlan.zhihu.com/p/28462545)
++ [DNN-HMM语音识别](https://zhuanlan.zhihu.com/p/22914521)
++ 
+
 # attention 模型
 
 + [END-TO-END ATTENTION-BASED LARGE VOCABULARY SPEECH RECOGNITION](https://arxiv.org/pdf/1508.04395.pdf)
