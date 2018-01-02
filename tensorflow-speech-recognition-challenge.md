@@ -21,4 +21,4 @@
 
 ## 衍生项目
 
-[keras的attention层]()
+[keras的attention层](https://github.com/NLP-Deeplearning-Club/keras_attention_block)
